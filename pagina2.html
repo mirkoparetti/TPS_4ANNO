@@ -1,1 +1,38 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Pagina 2 - Spedizione</title>
+</head>
+<body>
+    <nav>
+        Vai a: 
+        <a href="https://mirkoparetti.github.io/TPS_4ANNO/pagina1.html">Pagina 1 (Dati Personali)</a> | 
+        <a href="https://mirkoparetti.github.io/TPS_4ANNO/pagina3.html">Pagina 3 (Fatturazione)</a> | 
+        <a href="https://mirkoparetti.github.io/TPS_4ANNO/pagina4.html">Pagina 4 (Riepilogo)</a>
+    </nav>
+    <hr>
 
+    <h2>2. Dati di Spedizione</h2>
+
+    Indirizzo: <input type="text" id="indirizzoSped"><br><br>
+    Città: <input type="text" id="cittaSped"><br><br>
+    Nazione: <input type="text" id="nazioneSped"><br><br>
+
+    <button onclick="salvaEProcedi()">Avanti</button>
+
+    <script>
+        function salvaEProcedi() {
+            let indirizzo = document.getElementById("indirizzoSped").value;
+            let citta = document.getElementById("cittaSped").value;
+            let nazione = document.getElementById("nazioneSped").value;
+
+            localStorage.setItem("indirizzoSped", indirizzo);
+            localStorage.setItem("cittaSped", citta);
+            localStorage.setItem("nazioneSped", nazione);
+
+            window.location.href = "https://mirkoparetti.github.io/TPS_4ANNO/pagina3.html";
+        }
+    </script>
+</body>
+</html>
