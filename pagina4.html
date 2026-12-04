@@ -1,1 +1,58 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Pagina 4 - Riepilogo</title>
+</head>
+<body>
+    <nav>
+        Vai a: 
+        <a href="https://mirkoparetti.github.io/TPS_4ANNO/pagina1.html">Pagina 1 (Dati Personali)</a> | 
+        <a href="https://mirkoparetti.github.io/TPS_4ANNO/pagina2.html">Pagina 2 (Spedizione)</a> | 
+        <a href="https://mirkoparetti.github.io/TPS_4ANNO/pagina3.html">Pagina 3 (Fatturazione)</a>
+    </nav>
+    <hr>
 
+    <h2>4. Riepilogo dei Dati</h2>
+
+    <h3>Dati Personali</h3>
+    <p>Nome: <span id="outNome"></span></p>
+    <p>Cognome: <span id="outCognome"></span></p>
+    <p>Età: <span id="outEta"></span></p>
+    <p>Sesso: <span id="outSesso"></span></p>
+
+    <h3>Dati di Spedizione</h3>
+    <p>Indirizzo: <span id="outIndirizzoSped"></span></p>
+    <p>Città: <span id="outCittaSped"></span></p>
+    <p>Nazione: <span id="outNazioneSped"></span></p>
+
+    <h3>Dati di Fatturazione</h3>
+    <p>Indirizzo: <span id="outIndirizzoFatt"></span></p>
+    <p>Città: <span id="outCittaFatt"></span></p>
+    <p>Nazione: <span id="outNazioneFatt"></span></p>
+    <p>Codice Fiscale: <span id="outCf"></span></p>
+
+    <button onclick="ricomincia()">Cancella tutto e ricomincia</button>
+
+    <script>
+        document.getElementById("outNome").innerText = localStorage.getItem("nome");
+        document.getElementById("outCognome").innerText = localStorage.getItem("cognome");
+        document.getElementById("outEta").innerText = localStorage.getItem("eta");
+        document.getElementById("outSesso").innerText = localStorage.getItem("sesso");
+
+        document.getElementById("outIndirizzoSped").innerText = localStorage.getItem("indirizzoSped");
+        document.getElementById("outCittaSped").innerText = localStorage.getItem("cittaSped");
+        document.getElementById("outNazioneSped").innerText = localStorage.getItem("nazioneSped");
+
+        document.getElementById("outIndirizzoFatt").innerText = localStorage.getItem("indirizzoFatt");
+        document.getElementById("outCittaFatt").innerText = localStorage.getItem("cittaFatt");
+        document.getElementById("outNazioneFatt").innerText = localStorage.getItem("nazioneFatt");
+        document.getElementById("outCf").innerText = localStorage.getItem("cf");
+
+        function ricomincia() {
+            localStorage.clear();
+            window.location.href = "https://mirkoparetti.github.io/TPS_4ANNO/pagina1.html";
+        }
+    </script>
+</body>
+</html>
