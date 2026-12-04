@@ -1,1 +1,41 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Pagina 3 - Fatturazione</title>
+</head>
+<body>
+    <nav>
+        Vai a: 
+        <a href="https://mirkoparetti.github.io/TPS_4ANNO/pagina1.html">Pagina 1 (Dati Personali)</a> | 
+        <a href="https://mirkoparetti.github.io/TPS_4ANNO/pagina2.html">Pagina 2 (Spedizione)</a> | 
+        <a href="https://mirkoparetti.github.io/TPS_4ANNO/pagina4.html">Pagina 4 (Riepilogo)</a>
+    </nav>
+    <hr>
 
+    <h2>3. Dati di Fatturazione</h2>
+
+    Indirizzo: <input type="text" id="indirizzoFatt"><br><br>
+    Città: <input type="text" id="cittaFatt"><br><br>
+    Nazione: <input type="text" id="nazioneFatt"><br><br>
+    Codice Fiscale: <input type="text" id="cf"><br><br>
+
+    <button onclick="salvaEProcedi()">Vai al Riepilogo</button>
+
+    <script>
+        function salvaEProcedi() {
+            let indirizzo = document.getElementById("indirizzoFatt").value;
+            let citta = document.getElementById("cittaFatt").value;
+            let nazione = document.getElementById("nazioneFatt").value;
+            let cf = document.getElementById("cf").value;
+
+            localStorage.setItem("indirizzoFatt", indirizzo);
+            localStorage.setItem("cittaFatt", citta);
+            localStorage.setItem("nazioneFatt", nazione);
+            localStorage.setItem("cf", cf);
+
+            window.location.href = "https://mirkoparetti.github.io/TPS_4ANNO/pagina4.html";
+        }
+    </script>
+</body>
+</html>
